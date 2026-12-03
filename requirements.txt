@@ -11,7 +11,7 @@ python-dotenv==1.2.3
 bcrypt==5.0.0                  # hash de senha
 PyJWT==2.15.1                  # tokens de autenticação
 pandas==3.0.6                  # análise de dados da página Analytics (instala o numpy junto)
+httpx==0.28.1                  # cliente HTTP: a API usa para falar com o Resend
 
 # Somente para desenvolvimento e testes
 pytest==9.1.1
-httpx==0.28.1
